@@ -11,4 +11,4 @@ The book tells the story of an author who loses himself to complacency in his wo
 
 Its strongest point is definitely the ending which forces Gregor, the protagonist, to confront who he has become while simultaneously being loving and endearing.
 
-There is a certain playfulness to the book as a whole, in the language and in the stories the young Gregor writes as a student which I quite enjoyed.
+There is a certain playfulness to the book as a whole, in the language and in the stories the young Gregor writes as a student, which I quite enjoyed.
